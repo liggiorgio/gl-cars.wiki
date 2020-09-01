@@ -1,4 +1,3 @@
-# Overview
 The following document is meant to describe the development of “OpenGL Car Physics Demo”, a 3D driving simulation project related to the course “Real-Time Graphics Programming”.
 
 The main goal of this application is to simulate a vehicle which the user can control via keyboard, in an environment featuring different terrain types; in addition, the user can interact via a GUI to change the value of different physical properties resembling the car’s capabilities, such as friction and acceleration.

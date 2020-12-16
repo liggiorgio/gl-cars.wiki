@@ -1,5 +1,1 @@
-<p align="center">
-  <div class="footer">
-            &copy; Example Stack Footer
-        </div>
-</p>
+&copy; 2019 Giorgio Liggio

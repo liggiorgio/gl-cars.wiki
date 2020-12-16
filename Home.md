@@ -16,12 +16,12 @@ Welcome to the OpenGL Car Physics Demo!
     - [Acceleration power](https://github.com/liggiorgio/gl-cars/wiki/Software-application#acceleration-power)
     - [Stability assist](https://github.com/liggiorgio/gl-cars/wiki/Software-application#stability-assist)
     - [Presets](https://github.com/liggiorgio/gl-cars/wiki/Software-application#presets)
-- Implementation details
-  - Main loop
-  - OpenGL shaders
-    - Skybox
-    - Terrain
-    - Car
+- [Implementation details](https://github.com/liggiorgio/gl-cars/wiki/Implementation-details)
+  - [Main loop](https://github.com/liggiorgio/gl-cars/wiki/Implementation-details#main-loop)
+  - [OpenGL shaders](https://github.com/liggiorgio/gl-cars/wiki/Implementation-details#opengl-shaders)
+    - [Skybox](https://github.com/liggiorgio/gl-cars/wiki/Implementation-details#skybox)
+    - [Terrain](https://github.com/liggiorgio/gl-cars/wiki/Implementation-details#terrain)
+    - [Car](https://github.com/liggiorgio/gl-cars/wiki/Implementation-details#car)
 - Simulation considerations
   - Limitations
   - Comparison with `btRaycastVehicle`

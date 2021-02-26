@@ -22,7 +22,7 @@ Welcome to the OpenGL Car Physics Demo!
     - [Skybox](https://github.com/liggiorgio/gl-cars/wiki/Implementation-details#skybox)
     - [Terrain](https://github.com/liggiorgio/gl-cars/wiki/Implementation-details#terrain)
     - [Car](https://github.com/liggiorgio/gl-cars/wiki/Implementation-details#car)
-- Simulation considerations
-  - Limitations
-  - Comparison with `btRaycastVehicle`
+- [Simulation considerations](https://github.com/liggiorgio/gl-cars/wiki/Simulation-considerations)
+  - [Limitations](https://github.com/liggiorgio/gl-cars/wiki/Simulation-considerations#limitations)
+  - [Comparison with `btRaycastVehicle`](https://github.com/liggiorgio/gl-cars/wiki/Simulation-considerations#comparison-with-btraycastvehicle)
 - Conclusions

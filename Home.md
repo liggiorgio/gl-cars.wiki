@@ -1,4 +1,4 @@
-Welcome to the OpenGL Car Physics Demo!
+Welcome to the OpenGL Car Physics Demo wiki!
 
 # Contents
 - [Overview](https://github.com/liggiorgio/gl-cars/wiki/Overview)

@@ -1,1 +1,1 @@
-&copy; 2019 Giorgio Liggio
+<div align="center">&copy; 2019 Giorgio Liggio</div>
